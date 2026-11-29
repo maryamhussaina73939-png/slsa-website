@@ -23,7 +23,7 @@ const pillars = [
 ];
 
 // Overview photo: put your file in public/images/comi.jpg
-const overviewPhoto = { src: "/images/comi.jpg", alt: "SLSA students at an event" };
+const overviewPhoto = { src: "/images/COMI.JPG", alt: "SLSA students at an event" };
 
 export default async function EventsPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
   const { category } = await searchParams;

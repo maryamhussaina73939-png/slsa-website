@@ -87,8 +87,8 @@ const eventPhotos: Record<string, { cover?: string; gallery?: string[] }> = {
 
   // ── Sports
   "annual-sports-meet-2-0": { cover: "SP0.jpeg", gallery: ["SP1.jpeg", "SP2.jpeg", "SP3.jpeg","SP4.jpeg","SP5.jpeg","SP6.jpeg","SP7.jpeg","SP8.jpeg","SP9.jpeg","SP10.jpeg"] },
-  "batch-wise-badminton-tournament": { cover: "BD0.JPG", gallery: ["BD1.JPG", "BD2.JPG","BD3.JPG","BD4.JPG","BD5.JPG","BD6.JPG"] },
-  "slsa-pakistan-students-association-friendly-badminton-tournament": { cover: "BAD0.JPG", gallery: ["BAD1.JPG", "BAD2.JPG", "BAD3.JPG", "BAD4.JPG","BAD5.JPG"] },
+  "batch-wise-badminton-tournament": { cover: "BD0.jpg", gallery: ["BD1.jpg", "BD2.jpg","BD3.JPG","BD4.JPG","BD5.JPG","BD6.JPG"] },
+  "slsa-pakistan-students-association-friendly-badminton-tournament": { cover: "BAD0.jpg", gallery: ["BAD1.JPG", "BAD2.jpg", "BAD3.JPG", "BAD4.JPG","BAD5.JPG"] },
   "galatta-eve-mini-games": { cover: "G0.JPG", gallery: ["G1.JPG", "G2.JPG", "G3.JPG","G4.JPG","G5.JPG","G6.JPG","G7.JPG"] },
   "movie-night": { cover: "N0.jpeg", gallery: ["N1.jpeg" ,"N3.jpeg","N4.jpeg",] },
   "movie-night-2-0": { cover: "MM0.jpeg", gallery: [ "MM2.jpeg","MM3.jpeg","M4.jpeg","M5.jpeg","M6.jpeg"] },

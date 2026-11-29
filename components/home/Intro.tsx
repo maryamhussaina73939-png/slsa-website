@@ -26,7 +26,7 @@ export function Intro() {
 
           <Parallax offset={30} className="relative">
             <Photo
-              image={{ src: "/images/hero.jpg", alt: "SLSA students together" }}
+              image={{ src: "/images/hero.JPG", alt: "SLSA students together" }}
               className="aspect-[3/2] shadow-lift"
               sizes="(min-width:1024px) 50vw, 100vw"
             />
