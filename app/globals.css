@@ -1,0 +1,299 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+@import "@fontsource-variable/playfair-display/index.css";
+@import "@fontsource-variable/playfair-display/wght-italic.css";
+@import "@fontsource-variable/manrope/index.css";
+
+/* ───────── SLSA DESIGN TOKENS (official palette only) ───────── */
+@theme {
+  --color-maroon: #690d42;        /* Primary Royal Maroon */
+  --color-burgundy: #390820;      /* Deep Burgundy */
+  --color-wine: #4a092d;          /* Dark Wine */
+  --color-gold: #d9b16f;          /* Heritage Gold */
+  --color-gold-soft: #e8c58d;     /* Soft Gold */
+  --color-ivory: #faf7f2;         /* Warm Ivory */
+  --color-white: #ffffff;
+  --color-lanka-green: #00a878;   /* Sri Lankan Green */
+  --color-lanka-orange: #f58212;  /* Heritage Orange */
+  --color-ink: #24202a;           /* Text Dark */
+  --color-muted: #77717b;         /* Muted Grey */
+  --color-line: #e9e1d6;          /* ivory-tinted hairline */
+
+  --font-display: "Playfair Display Variable", "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope Variable", "Manrope", system-ui, sans-serif;
+
+  --radius-card: 1.25rem;
+  --radius-frame: 2rem;
+
+  --shadow-card: 0 1px 2px rgb(57 8 32 / 0.06), 0 12px 32px -12px rgb(57 8 32 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(57 8 32 / 0.08), 0 28px 56px -20px rgb(57 8 32 / 0.35);
+
+  --breakpoint-xs: 30rem;
+}
+
+:root {
+  --header-h: 4.5rem;
+  scroll-padding-top: 6rem;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-maroon);
+  color: var(--color-gold-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.on-light :focus-visible,
+.bg-ivory :focus-visible,
+.bg-white :focus-visible {
+  outline-color: var(--color-maroon);
+}
+
+/* ───────── Typography scale ───────── */
+.display-xl {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  font-size: clamp(2.5rem, 7.2vw, 6.25rem);
+  text-wrap: balance;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  text-wrap: balance;
+}
+.display-md {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  text-wrap: balance;
+}
+.display-sm {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.2;
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+}
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.lead {
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  line-height: 1.75;
+}
+
+/* ───────── Layout ───────── */
+.container-x {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+.section {
+  padding-block: clamp(4.5rem, 9vw, 8rem);
+}
+
+/* ───────── Gradients ───────── */
+.bg-brand {
+  background: linear-gradient(135deg, var(--color-maroon) 0%, var(--color-wine) 55%, var(--color-burgundy) 100%);
+}
+.bg-brand-deep {
+  background: linear-gradient(160deg, var(--color-wine) 0%, var(--color-burgundy) 100%);
+}
+.bg-maroon-gold {
+  background: linear-gradient(120deg, var(--color-maroon) 0%, #8a3a4a 55%, var(--color-gold) 135%);
+}
+.text-gold-gradient {
+  background: linear-gradient(100deg, var(--color-gold) 0%, var(--color-gold-soft) 50%, var(--color-gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Decorative gold rule */
+.gold-rule {
+  display: block;
+  height: 1px;
+  width: 4.5rem;
+  background: linear-gradient(90deg, var(--color-gold), transparent);
+}
+.gold-rule-center {
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  width: 7rem;
+  margin-inline: auto;
+}
+
+/* Subtle patterned texture for dark sections */
+.pattern-lines {
+  background-image:
+    repeating-linear-gradient(135deg, rgb(217 177 111 / 0.05) 0 1px, transparent 1px 22px);
+}
+
+/* ───────── Buttons ───────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s, color 0.3s,
+    border-color 0.3s, box-shadow 0.3s;
+  will-change: transform;
+}
+.btn:active { transform: scale(0.98); }
+.btn-gold {
+  background: linear-gradient(120deg, var(--color-gold) 0%, var(--color-gold-soft) 100%);
+  color: var(--color-burgundy);
+  box-shadow: 0 10px 24px -10px rgb(217 177 111 / 0.6);
+}
+.btn-gold:hover { box-shadow: 0 16px 32px -12px rgb(217 177 111 / 0.8); transform: translateY(-2px); }
+.btn-maroon {
+  background: var(--color-maroon);
+  color: var(--color-ivory);
+}
+.btn-maroon:hover { background: var(--color-wine); transform: translateY(-2px); box-shadow: var(--shadow-card); }
+.btn-outline-light {
+  border-color: rgb(250 247 242 / 0.55);
+  color: var(--color-ivory);
+  background: rgb(250 247 242 / 0.04);
+  backdrop-filter: blur(6px);
+}
+.btn-outline-light:hover { background: var(--color-ivory); color: var(--color-burgundy); transform: translateY(-2px); }
+.btn-outline-maroon {
+  border-color: var(--color-maroon);
+  color: var(--color-maroon);
+}
+.btn-outline-maroon:hover { background: var(--color-maroon); color: var(--color-ivory); transform: translateY(-2px); }
+.btn[aria-disabled="true"], .btn:disabled { opacity: 0.55; cursor: not-allowed; pointer-events: none; }
+
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-weight: 700; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--color-maroon);
+}
+.link-arrow svg { transition: transform 0.3s; }
+.link-arrow:hover svg { transform: translateX(4px); }
+
+/* ───────── Cards & form ───────── */
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.field {
+  width: 100%;
+  min-height: 3.1rem;
+  padding: 0.8rem 1rem;
+  background: var(--color-white);
+  color: var(--color-ink);
+  border: 1px solid #d9cfc2;
+  border-radius: 0.85rem;
+  font: inherit;
+  font-size: 1rem; /* 16px prevents iOS zoom */
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.field::placeholder { color: var(--color-muted); }
+.field:hover { border-color: var(--color-maroon); }
+.field:focus { outline: none; border-color: var(--color-maroon); box-shadow: 0 0 0 4px rgb(105 13 66 / 0.14); }
+.field[aria-invalid="true"] { border-color: #a4161a; }
+
+/* Image zoom on hover */
+.zoom-img { transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1); }
+.group:hover .zoom-img { transform: scale(1.06); }
+
+/* Loader (CSS-only so it can never get stuck without JS) */
+.site-loader {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center;
+  background: linear-gradient(160deg, var(--color-wine), var(--color-burgundy));
+  animation: loader-out 0.8s cubic-bezier(0.76, 0, 0.24, 1) 1.5s forwards;
+}
+.site-loader .loader-badge { animation: loader-pop 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.site-loader .loader-bar::after {
+  content: ""; display: block; height: 100%; width: 100%; transform-origin: left;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-soft));
+  animation: loader-bar 1.4s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+@keyframes loader-out { to { opacity: 0; visibility: hidden; transform: translateY(-2%); } }
+@keyframes loader-pop { from { opacity: 0; transform: scale(0.86); } to { opacity: 1; transform: scale(1); } }
+@keyframes loader-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Ambient drifting light for dark hero fallbacks */
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(4%, -3%, 0) scale(1.08); }
+}
+.drift { animation: drift 18s ease-in-out infinite; }
+.drift-slow { animation: drift 26s ease-in-out infinite reverse; }
+
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(100%); }
+}
+
+/* Prose for articles */
+.prose-slsa p { margin-bottom: 1.25rem; font-size: 1.075rem; line-height: 1.85; }
+.prose-slsa p:first-child::first-letter {
+  font-family: var(--font-display); float: left; font-size: 4.2rem; line-height: 0.8;
+  padding: 0.4rem 0.7rem 0 0; color: var(--color-maroon); font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .site-loader { animation-delay: 0.2s; }
+}
+
+.sr-only-focusable:not(:focus):not(:focus-within) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+@keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.14) translate3d(-1.5%, -1%, 0); } }
+.kenburns { animation: kenburns 26s ease-in-out infinite alternate; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 40s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
