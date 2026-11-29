@@ -58,7 +58,7 @@ const exp = [
   { src: "/images/AIU1.jpg", alt: "Campus life at AIU" },
   { src: "/images/AIU3.jpg", alt: "Student community" },
   { src: "/images/AIU4.jpg", alt: "Academic environment" },
-  { src: "/images/AIU6.jpg", alt: "Cultural diversity" },
+  { src: "/images/AIU6.JPG", alt: "Cultural diversity" },
 ];
 
 export default function ScholarshipPage() {
