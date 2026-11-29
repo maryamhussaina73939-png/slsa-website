@@ -72,10 +72,10 @@ export const featuredSessionId = "2025-2026";
 
 /** Replace with the real advisor details supplied by SLSA. */
 export const advisor: Advisor = {
-  name: "Dr. Basheer Riskhan",
+  name: "Prof.Dr. Basheer Riskhan",
   designation: "Dean, School of Computing and Informatics | SLSA  Advisor",
   department: "Albukhary International University, Alor Setar, Kedah, Malaysia.",
-  bio: "Dr. Basheer Riskhan is the Dean of the School of Computing and Informatics at Albukhary International University. With over 17 years of academic experience, he brings extensive knowledge and expertise in higher education, research, and academic leadership.\n\nHis research interests span data science, big data analytics, cloud computing, cybersecurity, the Internet of Things (IoT), and applied machine learning. His academic contributions reflect a commitment to technological advancement, research, and knowledge development.",
+  bio: "Prof.Dr. Basheer Riskhan is the Dean of the School of Computing and Informatics at Albukhary International University. With over 17 years of academic experience, he brings extensive knowledge and expertise in higher education, research, and academic leadership.\n\nHis research interests span data science, big data analytics, cloud computing, cybersecurity, the Internet of Things (IoT), and applied machine learning. His academic contributions reflect a commitment to technological advancement, research, and knowledge development.",
   role: "As the association's advisor, Dr. Basheer Riskhan provides guidance and support to the SLSA executive committee, contributing to effective leadership, organisational development, and programme planning. He serves as an important link between the association and the university, helping ensure that its initiatives align with university values and objectives.",
   background: [
     "Current Position: Dean, School of Computing and Informatics, Albukhary International University.",
