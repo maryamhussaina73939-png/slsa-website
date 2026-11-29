@@ -30,7 +30,7 @@ export const portrait = (n: number, alt: string): Img => ({
   height: 1000,
 });
 
-export const hero = { src: "/images/hero.jpg", alt: "SLSA students at AIU", width: 2400, height: 1400 };
+export const hero = { src: "/images/hero.JPG", alt: "SLSA students at AIU", width: 1920, height: 1080 };
 
 /** Best matching theme for each event category. */
 const categoryTheme: Record<EventCategorySlug, StockTheme> = {
